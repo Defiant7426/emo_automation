@@ -1,0 +1,156 @@
+
+Pregunta: ¿Qué es el EMO?
+Respuesta: El Examen Médico Ocupacional (EMO) es una evaluación médica obligatoria que determina el estado de salud del trabajador en relación a su puesto laboral.
+
+Pregunta: ¿Por qué es obligatorio realizar un EMO?
+Respuesta: Porque está regulado por la normativa de seguridad y salud en el trabajo. Su objetivo es prevenir riesgos, identificar enfermedades ocupacionales y proteger al trabajador y a la empresa.
+
+Pregunta: ¿Qué tipos de EMO existen?
+Respuesta: Existen varios tipos: pre-ocupacional (antes de ingresar a trabajar), periódico (cada cierto tiempo), de reintegro (tras una ausencia prolongada), de retiro (al dejar la empresa) y específicos (cuando el puesto lo requiere).
+
+Pregunta: ¿En qué consiste un EMO pre-ocupacional?
+Respuesta: Es el examen que se realiza antes de que un trabajador ingrese a la empresa, para determinar si es apto física y psicológicamente para el puesto.
+
+Pregunta: ¿En qué consiste un EMO periódico?
+Respuesta: Es un examen rutinario que se realiza cada cierto tiempo (generalmente anual o bianual) para monitorear el estado de salud del trabajador y prevenir enfermedades relacionadas al trabajo.
+
+Pregunta: ¿En qué consiste un EMO de retiro?
+Respuesta: Es el examen que se realiza cuando un trabajador deja la empresa. Sirve para evaluar si el empleado presenta alguna enfermedad ocupacional generada durante su tiempo de trabajo.
+
+Pregunta: ¿Qué especialidades incluye un EMO?
+Respuesta: Incluye medicina general, psicología, oftalmología, otorrinolaringología (audiometría), neumología (espirometría), laboratorio clínico, radiología, entre otros estudios según el perfil laboral.
+
+Pregunta: ¿Debo ir en ayunas?
+Respuesta: Sí. Se requiere un ayuno mínimo de 8 horas para los análisis de laboratorio. Puede tomar agua, pero no café, té, leche ni alcohol.
+
+Pregunta: ¿Cuánto dura un EMO completo?
+Respuesta: Generalmente entre 2 y 3 horas, dependiendo de la cantidad de pruebas y la afluencia de pacientes.
+
+Pregunta: ¿Qué documentos debo presentar?
+Respuesta: DNI vigente o carnet de extranjería. En caso de estar en tratamiento médico, llevar recetas, informes o exámenes previos.
+
+Pregunta: ¿Debo pagar por el EMO?
+Respuesta: No. El costo lo asume la empresa, ya que forma parte de sus obligaciones en seguridad y salud ocupacional.
+
+Pregunta: ¿El EMO afecta mi contratación?
+Respuesta: Sí. Si en el EMO se determina que no es apto para el puesto, la empresa puede decidir no contratarlo.
+
+Pregunta: ¿Qué pasa si no asisto al EMO?
+Respuesta: No podrá ser contratado o reincorporado a sus funciones. Además, la empresa puede notificar la inasistencia como incumplimiento de proceso.
+
+Pregunta: ¿Qué sucede si llego tarde a mi cita?
+Respuesta: El sistema puede reprogramar automáticamente su cita si aún hay disponibilidad. Si no, deberá coordinar una nueva fecha.
+
+Pregunta: ¿Qué debo evitar antes del examen?
+Respuesta: Evitar alcohol 72 horas antes, fumar el mismo día, café, bebidas energéticas y ejercicio físico intenso antes de los exámenes.
+
+Pregunta: ¿Qué ropa debo usar?
+Respuesta: Ropa cómoda y holgada. Evitar prendas con metal para pruebas como rayos X o resonancias.
+
+Pregunta: ¿Puedo acudir acompañado?
+Respuesta: Sí, pero el acompañante no puede ingresar a los consultorios ni a las pruebas médicas.
+
+Pregunta: ¿Se entregan los resultados al paciente?
+Respuesta: Sí. Se entrega un informe médico ocupacional al trabajador y a la empresa, respetando la confidencialidad de la información.
+
+Pregunta: ¿El EMO es confidencial?
+Respuesta: Sí. Solo el trabajador y la empresa tienen acceso al informe médico ocupacional, conforme a la normativa de protección de datos.
+
+Pregunta: ¿Qué pasa si el resultado indica que no soy apto?
+Respuesta: El médico ocupacional puede recomendar restricciones, reubicación o, en casos graves, determinar que el trabajador no es apto para el puesto.
+
+Pregunta: ¿Qué sucede si tengo alguna enfermedad crónica?
+Respuesta: No necesariamente lo inhabilita. Se evaluará si la enfermedad es compatible con las funciones del puesto y se darán recomendaciones.
+
+Pregunta: ¿Quién coordina mi cita de EMO?
+Respuesta: El sistema automatizado multi-agente envía una propuesta de cita vía WhatsApp, la cual puede confirmar o reprogramar.
+
+Pregunta: ¿Qué pasa si no respondo al mensaje de cita?
+Respuesta: El sistema enviará recordatorios automáticos en intervalos programados (15, 7, 3, 2 y 1 día antes del vencimiento).
+
+Pregunta: ¿Puedo reprogramar mi cita?
+Respuesta: Sí, desde el mismo chat de WhatsApp podrá solicitar otra fecha u horario según disponibilidad.
+
+Pregunta: ¿Qué sucede si me enfermo el día del EMO?
+Respuesta: Puede reprogramar informando al sistema, pero es recomendable notificar a su empleador también.
+
+Pregunta: ¿Qué incluye la audiometría?
+Respuesta: Es una prueba que evalúa la capacidad auditiva del trabajador, importante para puestos con exposición a ruidos.
+
+Pregunta: ¿Qué incluye la espirometría?
+Respuesta: Es una prueba de función pulmonar para medir la capacidad respiratoria, útil en trabajadores expuestos a polvos, gases o sustancias químicas.
+
+Pregunta: ¿Qué incluye el examen psicológico?
+Respuesta: Evalúa aspectos emocionales, cognitivos y de comportamiento para verificar que el trabajador esté apto psicológicamente para el puesto.
+
+Pregunta: ¿Qué incluye el examen oftalmológico?
+Respuesta: Revisa agudeza visual, visión de colores, profundidad y otras pruebas según la necesidad del puesto.
+
+Pregunta: ¿Qué incluye el laboratorio clínico?
+Respuesta: Incluye hemograma, glucosa, perfil lipídico, examen de orina y otros análisis determinados por el perfil ocupacional.
+
+Pregunta: ¿Qué pasa si estoy tomando medicación?
+Respuesta: Debe informar al médico antes del examen y llevar sus recetas o informes médicos para una correcta evaluación.
+
+Pregunta: ¿Qué pasa si estoy embarazada?
+Respuesta: Algunas pruebas como radiografías pueden ser restringidas o sustituidas. Debe informar su estado al personal médico.
+
+Pregunta: ¿Qué diferencia hay entre el apto y apto con restricciones?
+Respuesta: "Apto" significa que puede desempeñar el puesto sin limitaciones. "Apto con restricciones" significa que tiene algunas condiciones que requieren ajustes o limitaciones.
+
+Pregunta: ¿Qué pasa si mi resultado es no apto?
+Respuesta: No podrá desempeñar el puesto actual, pero puede ser evaluado para otras funciones según decisión de la empresa.
+
+Pregunta: ¿Puedo pedir copia de mi informe?
+Respuesta: Sí, el trabajador tiene derecho a solicitar copia de su informe médico ocupacional.
+
+Pregunta: ¿Qué debo hacer después del EMO?
+Respuesta: Seguir las recomendaciones médicas. Si tiene restricciones, comunicarlas a su jefe inmediato o al área de recursos humanos.
+
+Pregunta: ¿El EMO detecta enfermedades comunes?
+Respuesta: Sí, puede detectar enfermedades como hipertensión, diabetes o problemas respiratorios, incluso si no están relacionadas al trabajo.
+
+Pregunta: ¿Qué sucede con mis datos médicos?
+Respuesta: Son almacenados de forma segura en la base de datos y solo se comparten con la empresa y el trabajador, garantizando confidencialidad.
+
+Pregunta: ¿Cada cuánto tiempo debo realizar el EMO?
+Respuesta: Según la ley, mínimo una vez al año para la mayoría de trabajadores, aunque algunos puestos de riesgo requieren mayor frecuencia.
+
+Pregunta: ¿Qué ocurre si trabajo en altura?
+Respuesta: Se incluyen pruebas adicionales como electrocardiograma y examen especializado para evaluar la capacidad de trabajar en condiciones de altura.
+
+Pregunta: ¿Qué ocurre si trabajo en minería?
+Respuesta: Además de los exámenes básicos, se incluyen radiografías de tórax y pruebas respiratorias más exhaustivas, por el riesgo de neumoconiosis.
+
+Pregunta: ¿Qué ocurre si trabajo en contacto con químicos?
+Respuesta: Se realizan análisis adicionales de hígado, riñón y sangre para descartar intoxicaciones o daños orgánicos.
+
+Pregunta: ¿Qué ocurre si trabajo en transporte?
+Respuesta: Incluye evaluación neurológica, visual y psicológica más estricta para garantizar la seguridad vial.
+
+Pregunta: ¿Qué ocurre si trabajo en oficinas?
+Respuesta: El examen es más básico, centrado en visión, ergonomía, salud mental y exámenes de laboratorio generales.
+
+Pregunta: ¿Qué es la trazabilidad del EMO?
+Respuesta: Es el registro digital de todo el proceso: desde la propuesta de cita hasta la entrega del resultado, para garantizar transparencia y control.
+
+Pregunta: ¿Cómo sé si mi cita fue confirmada?
+Respuesta: Recibirá un mensaje de confirmación vía WhatsApp y un correo o SMS de respaldo con los detalles de la cita.
+
+Pregunta: ¿El EMO puede detectar COVID-19?
+Respuesta: No de manera directa. Sin embargo, si el trabajador presenta síntomas, puede ser derivado para una prueba específica de descarte.
+
+Pregunta: ¿Qué pasa si no estoy de acuerdo con el resultado?
+Respuesta: Puede solicitar una reevaluación o segunda opinión médica dentro de los plazos establecidos.
+
+Pregunta: ¿Qué es un informe de aptitud ocupacional?
+Respuesta: Es el documento final que certifica si el trabajador es apto, apto con restricciones o no apto para desempeñar su labor.
+
+Pregunta: ¿Qué sucede si mi empresa cambia de EPS o centro médico?
+Respuesta: El EMO puede realizarse en el nuevo centro acreditado, pero los resultados anteriores siguen siendo válidos mientras no haya vencido el periodo correspondiente.
+
+Pregunta: ¿Qué plazo tengo para realizar mi EMO?
+Respuesta: Generalmente debe hacerse dentro de los 30 días antes de la fecha límite establecida por la empresa o la normativa.
+
+Pregunta: ¿El EMO tiene validez en todo el país?
+Respuesta: Sí, siempre y cuando sea realizado por un centro médico autorizado y registrado ante la autoridad competente.

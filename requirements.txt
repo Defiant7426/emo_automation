@@ -1,0 +1,29 @@
+# --- Backend y API ---
+fastapi==0.111.0          # Framework para construir nuestra API. Simple y rápido.
+uvicorn[standard]==0.29.0  # Servidor para ejecutar nuestra aplicación FastAPI.
+#pydantic==2.7.1           # Para la validación de datos (usado por FastAPI y para el estado del grafo).
+pydantic==2.11.9
+pydantic-settings==2.2.1  # Para gestionar la configuración desde el archivo .env.
+
+# --- Base de Datos ---
+sqlalchemy==2.0.30        # ORM para interactuar con PostgreSQL de forma segura y sencilla.
+psycopg2-binary==2.9.9    # El "conector" que permite a Python hablar con PostgreSQL.
+alembic==1.13.1           # Para manejar migraciones de la base de datos (cambios en las tablas).
+
+# --- Inteligencia Artificial (LangChain) ---
+langchain==0.2.1          # Orquestador principal para nuestros agentes y cadenas.
+langgraph==0.0.60         # Para construir la lógica de estados y el grafo de agentes.
+langchain-openai==0.1.7   # Conector específico para los modelos de OpenAI (GPT-4).
+langchain-community==0.2.1 # Componentes comunitarios de LangChain.
+
+# --- RAG (Retrieval-Augmented Generation) ---
+faiss-cpu==1.8.0          # Biblioteca para la búsqueda eficiente de vectores (el "cerebro" del RAG).
+pypdf==4.2.0              # Para leer los documentos PDF que usaremos en el RAG.
+langchain-text-splitters==0.2.0 # Utilidades para dividir los documentos en trozos manejables.
+
+# --- Utilidades ---
+python-dotenv==1.0.1      # Para cargar las variables del archivo .env en la aplicación.
+twilio==9.1.1             # Biblioteca para integrar con la API de WhatsApp de Twilio.
+
+# --- Zona Horaria ---
+tzdata # Para saber la zona horaria peruana y poder hacer la conversión a partir del UTC
